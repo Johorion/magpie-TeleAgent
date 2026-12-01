@@ -1,0 +1,11 @@
+{
+  "package": "magpie-teleagent",
+  "name": "magpie-TeleAgent",
+  "providers": [
+    "teleagent"
+  ],
+  "summary": {
+    "en": "TeleAgent, China Telecom TeleAI's super-agent, wired into magpie as a provider.",
+    "zh": "TeleAgent 由中国电信天翼 AI 出品（星辰超级智能体），这里把它接成 magpie 的供应商。"
+  }
+}
